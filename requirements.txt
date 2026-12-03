@@ -1,0 +1,3 @@
+wxpython
+mysql-connector-python
+python-dotenv
